@@ -1,0 +1,1907 @@
+{
+  "version": 1,
+  "settings": {
+    "name": "XiaoKang Resource Station",
+    "coverTitle": "XiaoKang Resource Station",
+    "tagline": "Providing you with free perks, a website quick-link tool, and awesome open-source projects.",
+    "sections": [
+      {
+        "id": "deals",
+        "label": "羊毛专区",
+        "subtitle": "Wool Section",
+        "visible": true
+      },
+      {
+        "id": "links",
+        "label": "网站直达",
+        "subtitle": "Direct to Website",
+        "visible": true
+      },
+      {
+        "id": "oss",
+        "label": "开源宝藏",
+        "subtitle": "Open Source Treasure",
+        "visible": true
+      }
+    ]
+  },
+  "networkTools": [],
+  "deals": [
+    {
+      "id": "tencent-lighthouse-new",
+      "name": "腾讯云轻量服务器新购免费 1 个月",
+      "description": "WorkBuddy 联合活动：0 元新购 2核2G4M 轻量应用服务器 1 个月，共 900 台，每日限量",
+      "url": "https://developer.cloud.tencent.com/article/2727729",
+      "category": "云服务器",
+      "tags": [
+        "腾讯云",
+        "国内"
+      ],
+      "visible": true,
+      "price": "免费 1 个月",
+      "requirements": "仅限 WorkBuddy 个人版用户；需召唤腾讯轻量云专家并完成授权与一次有效对话，通过活动页领取；适用北京/上海/广州",
+      "expiresAt": "2026-12-31",
+      "verifiedAt": "2026-11-23",
+      "risk": "low"
+    },
+    {
+      "id": "tencent-lighthouse-renew",
+      "name": "腾讯云轻量服务器续费免费 1 个月",
+      "description": "已持有 2核2G4M 或 4核4G3M 轻量实例的用户可 0 元续费对应实例 1 个月，各 50 台",
+      "url": "https://developer.cloud.tencent.com/article/2727729",
+      "category": "云服务器",
+      "tags": [
+        "腾讯云",
+        "国内"
+      ],
+      "visible": true,
+      "price": "免费 1 个月",
+      "requirements": "仅限 WorkBuddy 个人版用户且已持有对应规格实例；领取方式同新购活动",
+      "expiresAt": "2026-12-31",
+      "verifiedAt": "2026-11-23",
+      "risk": "low"
+    },
+    {
+      "id": "gcp-always-free",
+      "name": "Google Cloud 永久免费 e2-micro",
+      "description": "Always Free 长期免费层：每月免费额度内的 e2-micro 实例 + 30GB 标准磁盘等资源",
+      "url": "https://cloud.google.com/free",
+      "category": "云服务器",
+      "tags": [
+        "大厂",
+        "长期免费"
+      ],
+      "visible": true,
+      "price": "免费",
+      "requirements": "需绑卡验证身份；用量须在免费额度内，超额会收费",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-23",
+      "risk": "low"
+    },
+    {
+      "id": "azure-for-students",
+      "name": "Azure 学生版免费额度",
+      "description": "学生专享：$100 额度 + 一批 12 个月免费服务 + 长期免费服务，无需信用卡",
+      "url": "https://azure.microsoft.com/en-us/free/students",
+      "category": "云服务器",
+      "tags": [
+        "大厂",
+        "学生"
+      ],
+      "visible": true,
+      "price": "免费",
+      "requirements": "需大学生身份验证（学校邮箱）；无需信用卡",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-23",
+      "risk": "low"
+    },
+    {
+      "id": "kamatera-trial",
+      "name": "Kamatera 30 天免费试用",
+      "description": "30 天试用期内可用 $100 额度配置一台云服务器，配置自选",
+      "url": "https://www.kamatera.com/",
+      "category": "云服务器",
+      "tags": [
+        "试用"
+      ],
+      "visible": true,
+      "price": "$100 额度 / 30 天",
+      "requirements": "需绑卡；试用结束未取消会开始收费",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-23",
+      "risk": "medium"
+    },
+    {
+      "id": "digitalocean-200",
+      "name": "DigitalOcean 新客 $200 额度",
+      "description": "新账号 $200 免费额度，60 天内有效，可开 VPS、数据库等任意服务",
+      "url": "https://www.digitalocean.com/",
+      "category": "云服务器",
+      "tags": [
+        "大厂",
+        "新客"
+      ],
+      "visible": true,
+      "price": "$200 额度 / 60 天",
+      "requirements": "新账号；需绑卡或 PayPal 验证",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-23",
+      "risk": "medium"
+    },
+    {
+      "id": "netcup-new",
+      "name": "netcup 新客优惠",
+      "description": "德国老牌主机商新客福利：首单立减 €5，部分 VPS 套餐首月免费（如 VPS 1000 G12.5）",
+      "url": "https://www.netcup.com/en",
+      "category": "云服务器",
+      "tags": [
+        "欧洲"
+      ],
+      "visible": true,
+      "price": "立减 €5 起",
+      "requirements": "新客首单；具体优惠以官网结算页为准",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-23",
+      "risk": "low"
+    },
+    {
+      "id": "racknerd-bf",
+      "name": "RackNerd 黑五 VPS $15.98/年起",
+      "description": "RackNerd 黑五大促：KVM VPS $15.98/年起（1核1G/20GB SSD/3TB 流量），终身续费同价，含独立 IPv4，多机房可选。",
+      "url": "https://www.racknerd.com/BlackFriday/",
+      "category": "云服务器",
+      "tags": [
+        "年付",
+        "促销"
+      ],
+      "visible": true,
+      "price": "$15.98/年起",
+      "requirements": "黑五活动价，官方页未注明截止日期；库存有限，售完为止；小厂商，年付有风险，按需入手",
+      "expiresAt": "",
+      "verifiedAt": "2026-12-01",
+      "risk": "medium"
+    },
+    {
+      "id": "modelscope-free",
+      "name": "魔搭 ModelScope 每日免费调用",
+      "description": "阿里开源社区：大量开源模型提供免费 API 调用，每日约 2000 次",
+      "url": "https://www.modelscope.cn/",
+      "category": "API 额度",
+      "tags": [
+        "国内",
+        "开源模型"
+      ],
+      "visible": true,
+      "price": "免费",
+      "requirements": "注册魔搭账号即可；单个模型有各自限额",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-23",
+      "risk": "low"
+    },
+    {
+      "id": "zhipu-glm-flash",
+      "name": "智谱 GLM-4.7-Flash 免费调用",
+      "description": "智谱开放平台的 Flash 系列模型免费调用，适合轻量对话与工具调用场景",
+      "url": "https://open.bigmodel.cn/",
+      "category": "模型试用",
+      "tags": [
+        "国内",
+        "国产模型"
+      ],
+      "visible": true,
+      "price": "免费",
+      "requirements": "注册智谱开放平台账号领取 API Key",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-23",
+      "risk": "low"
+    },
+    {
+      "id": "volcengine-ark",
+      "name": "火山方舟豆包免费额度",
+      "description": "火山引擎方舟平台：豆包 Lite 等模型提供免费调用额度（以官方页面为准）",
+      "url": "https://www.volcengine.com/product/ark",
+      "category": "API 额度",
+      "tags": [
+        "国内",
+        "国产模型"
+      ],
+      "visible": true,
+      "price": "免费额度",
+      "requirements": "注册火山引擎账号并开通方舟服务",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-23",
+      "risk": "low"
+    },
+    {
+      "id": "openrouter-free",
+      "name": "OpenRouter 免费模型",
+      "description": "聚合平台的免费模型池：每天 50 次免费请求，一个 Key 试多家模型",
+      "url": "https://openrouter.ai/",
+      "category": "API 额度",
+      "tags": [
+        "聚合"
+      ],
+      "visible": true,
+      "price": "免费",
+      "requirements": "注册账号即可；免费模型列表会随官方调整",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-23",
+      "risk": "low"
+    },
+    {
+      "id": "groq-free",
+      "name": "Groq 免费 API",
+      "description": "主打高速推理的免费层：Llama 等开源模型响应极快，每日有 token 额度",
+      "url": "https://groq.com/",
+      "category": "API 额度",
+      "tags": [
+        "高速"
+      ],
+      "visible": true,
+      "price": "免费",
+      "requirements": "注册账号自助生成 API Key，无需绑卡",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-23",
+      "risk": "low"
+    },
+    {
+      "id": "cerebras-free",
+      "name": "Cerebras 免费 API",
+      "description": "晶圆级芯片推理平台免费层，速度快，免绑卡即可试用",
+      "url": "https://www.cerebras.ai/",
+      "category": "API 额度",
+      "tags": [
+        "高速"
+      ],
+      "visible": true,
+      "price": "免费",
+      "requirements": "注册账号即可；免费层有速率限制",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-23",
+      "risk": "low"
+    },
+    {
+      "id": "gemini-api-free",
+      "name": "Google Gemini 免费 API",
+      "description": "AI Studio 免费层：Gemini Flash 等模型免费调用，自带 1M 上下文",
+      "url": "https://aistudio.google.com/",
+      "category": "API 额度",
+      "tags": [
+        "大厂"
+      ],
+      "visible": true,
+      "price": "免费",
+      "requirements": "有 Google 账号即可在 AI Studio 生成 Key；免费层数据可能用于改进产品",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-23",
+      "risk": "low"
+    },
+    {
+      "id": "e2b-credit",
+      "name": "E2B 沙箱 $100 免费额度",
+      "description": "给 AI Agent 用的云端代码沙箱：Hobby 计划一次性 $100 额度，无需信用卡",
+      "url": "https://e2b.dev/",
+      "category": "API 额度",
+      "tags": [
+        "Agent"
+      ],
+      "visible": true,
+      "price": "$100 额度",
+      "requirements": "注册即可；Hobby 计划每月 $0 起步",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-23",
+      "risk": "low"
+    },
+    {
+      "id": "wechat-ai-miniprogram-phase2",
+      "name": "微信「AI 小程序成长计划」二期",
+      "description": "微信联合腾讯云官方扶持：报名送 10 亿混元 Token + 10 万张 AI 生图额度，无云开发环境的另送 6 个月个人版环境。",
+      "url": "https://developers.weixin.qq.com/miniprogram/dev/wxcloudservice/wxcloud/billing/ai-inspire-plan.html",
+      "category": "API 额度",
+      "tags": [
+        "腾讯",
+        "国内"
+      ],
+      "visible": true,
+      "price": "免费（10 亿 Token + 10 万张生图）",
+      "requirements": "微信实名，注册个人小程序后在微信公众平台报名；额度仅限小程序与云开发服务端内使用；资源包自申请成功起 6 个月有效",
+      "expiresAt": "2026-12-31",
+      "verifiedAt": "2026-11-24",
+      "risk": "low"
+    },
+    {
+      "id": "aws-free-tier-200",
+      "name": "AWS 新用户免费套餐",
+      "description": "新用户最高 $200 服务抵扣金 + 12 个月免费云服务器（EC2 指定机型），Lightsail 免费 3 个月，CloudFront 永久免费层。",
+      "url": "https://aws.amazon.com/cn/campaigns/aws-cloudserver-ps-3floor",
+      "category": "云服务器",
+      "tags": [
+        "大厂",
+        "新客"
+      ],
+      "visible": true,
+      "price": "$200 抵扣金 / 12 个月",
+      "requirements": "新用户；免费计划 6 个月内无需绑卡不收费，开通付费服务需绑卡验证",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-24",
+      "risk": "medium"
+    },
+    {
+      "id": "azure-free-200",
+      "name": "Azure 免费账户 $200 额度",
+      "description": "新用户 $200 免费额度（30 天内使用）+ 12 个月免费服务 + 长期免费服务，覆盖虚拟机等 150+ 服务。",
+      "url": "https://azure.microsoft.com/en-us/free",
+      "category": "云服务器",
+      "tags": [
+        "大厂",
+        "新客"
+      ],
+      "visible": true,
+      "price": "$200 额度 / 30 天",
+      "requirements": "需手机号 + 信用卡/借记卡验证身份（$1 临时预授权后退还）；不转按量付费不扣费",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-24",
+      "risk": "medium"
+    },
+    {
+      "id": "aliyun-free-trial",
+      "name": "阿里云免费试用",
+      "description": "面向产品新用户的免费试用中心：ECS 等产品按额度或按时间免费体验，含个人与企业版试用。",
+      "url": "https://free.aliyun.com/",
+      "category": "云服务器",
+      "tags": [
+        "国内",
+        "大厂"
+      ],
+      "visible": true,
+      "price": "免费试用（按产品限额）",
+      "requirements": "需完成实名认证或企业认证；每账号仅一次试用权益；试用到期不清理可能产生扣费",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-24",
+      "risk": "medium"
+    },
+    {
+      "id": "nvidia-nim-free",
+      "name": "NVIDIA NIM 免费推理预览",
+      "description": "在 build.nvidia.com 上免费试用 Nemotron、Kimi 等前沿模型的推理接口，含智能体、长上下文、推理等类别。",
+      "url": "https://build.nvidia.com/",
+      "category": "模型试用",
+      "tags": [
+        "大厂",
+        "模型试用"
+      ],
+      "visible": true,
+      "price": "免费",
+      "requirements": "注册 NVIDIA 账号领取免费 API Key，按速率限制使用",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-24",
+      "risk": "low"
+    },
+    {
+      "id": "cartesia-free",
+      "name": "Cartesia 免费版语音 API",
+      "description": "语音 AI 平台免费档：每月 20K 语音额度，可用 TTS（Sonic）与 STT（Ink）及每月约 33 分钟语音助手分钟数。",
+      "url": "https://cartesia.ai/pricing",
+      "category": "API 额度",
+      "tags": [
+        "免费档"
+      ],
+      "visible": true,
+      "price": "免费（每月 20K 额度）",
+      "requirements": "注册即可；免费档无商业使用许可，超额即停不扣费",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-24",
+      "risk": "low"
+    },
+    {
+      "id": "lightnode-15-credit",
+      "name": "LightNode 新用户 $15 首充赠金",
+      "description": "新用户首次充值获高达 $15 永久赠金，可抵扣 VPS 费用；VPS 为 NVMe SSD + KVM + 独立 IP，按小时计费 $7.71/月起。",
+      "url": "https://go.lightnode.com/zh/free-vps",
+      "category": "云服务器",
+      "tags": [
+        "试用"
+      ],
+      "visible": true,
+      "price": "$15 首充赠金",
+      "requirements": "注册并完成首次充值才获赠金；小厂商，赠金用完按小时计费",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-24",
+      "risk": "medium"
+    },
+    {
+      "category": "云服务器",
+      "description": "$300 试用额度（30 天）+ Always Free 永久免费层：2 台 AMD VM、Arm 安培实例、对象存储等长期免费。",
+      "expiresAt": "",
+      "id": "oracle-cloud-free-tier",
+      "name": "Oracle Cloud 免费套餐",
+      "price": "$300 额度 / 30 天",
+      "requirements": "需绑卡验证身份（仅作验证，不会扣费）；30 天后未升级仍可继续用 Always Free 服务；闲置 30 天以上账号可能被回收",
+      "risk": "medium",
+      "tags": [
+        "大厂",
+        "长期免费"
+      ],
+      "url": "https://www.oracle.com/cloud/free/",
+      "verifiedAt": "2026-11-24",
+      "visible": true
+    },
+    {
+      "category": "免费额度",
+      "description": "免费 Notebook 环境可挂免费 GPU（P100 / T4×2），跑模型训练无需绑卡，单会话最长 12 小时。",
+      "expiresAt": "",
+      "id": "kaggle-free-gpu",
+      "name": "Kaggle Notebooks 免费 GPU",
+      "price": "免费",
+      "requirements": "注册 Kaggle 账号即可，无需绑卡；免费 GPU 繁忙时需排队",
+      "risk": "low",
+      "tags": [
+        "大厂",
+        "免费档"
+      ],
+      "url": "https://www.kaggle.com/docs/notebooks",
+      "verifiedAt": "2026-11-24",
+      "visible": true
+    },
+    {
+      "category": "API 额度",
+      "description": "新 API Key 一次性送 1 亿免费 Token，可用于 Mercury 扩散大模型（Mercury 3 等），OpenAI 兼容接口，无需绑卡。",
+      "expiresAt": "",
+      "id": "inception-mercury-free",
+      "name": "Inception Mercury 免费 1 亿 Token",
+      "price": "免费（1 亿 Token 一次性）",
+      "requirements": "注册账号创建 API Key 即可，无需绑卡；一次性额度，用完按量付费",
+      "risk": "low",
+      "tags": [
+        "免费档"
+      ],
+      "url": "https://www.inceptionlabs.ai/blog/mercury-2-10x-free-tokens",
+      "verifiedAt": "2026-11-24",
+      "visible": true
+    },
+    {
+      "category": "云服务器",
+      "description": "用 Luxor Agent Cloud 跑真实任务后公开发帖分享，经核实得 $10 免费额度（限一个工作区一次）。",
+      "expiresAt": "",
+      "id": "luxor-build-credit",
+      "name": "Luxor 分享构建得 $10 额度",
+      "price": "$10 额度（一次性）",
+      "requirements": "需先真实使用 Runners 跑任务，截图+公开分享并带 @luxorcloud，核实后发放到下一账单周期",
+      "risk": "medium",
+      "tags": [
+        "免费档"
+      ],
+      "url": "https://luxor.ai/docs/built-with-tenki",
+      "verifiedAt": "2026-11-24",
+      "visible": true
+    },
+    {
+      "category": "API 额度",
+      "description": "在读学生凭学校邮箱申请，一次性 $200 API 额度（1000+ 图文音视频与语言模型，同一 Key），有效期 12 个月。",
+      "expiresAt": "",
+      "id": "wiro-student-200",
+      "name": "Wiro 学生计划 $200 API 额度",
+      "price": "$200 额度 / 12 个月",
+      "requirements": "需学校邮箱注册账号并在应用内提交申请（学校、专业年级、用途），人工审核约 2 个工作日；仅限个人/学业使用",
+      "risk": "low",
+      "tags": [
+        "学生"
+      ],
+      "url": "https://wiro.ai/student",
+      "verifiedAt": "2026-11-24",
+      "visible": true
+    },
+    {
+      "category": "云服务器",
+      "description": "新用户通过官方优惠页注册得 $300 免费额度，可用于云服务器、GPU 云等全线产品。",
+      "expiresAt": "",
+      "id": "vultr-300-credit",
+      "name": "Vultr 新客 $300 额度",
+      "price": "$300 额度 / 30 天",
+      "requirements": "新客专享，需绑卡或 PayPal 验证；额度自注册起 30 天内有效，过期作废；仅限部分产品",
+      "risk": "medium",
+      "tags": [
+        "大厂",
+        "新客"
+      ],
+      "url": "https://www.vultr.com/coupons/",
+      "verifiedAt": "2026-11-24",
+      "visible": true
+    },
+    {
+      "category": "API 额度",
+      "description": "AI 搜索 API 免费档：每月 $10 额度 + $10 新人一次性奖励，无需绑卡，全部端点可用；另有学生 $100 与初创最高 $15,000 申请通道。",
+      "expiresAt": "",
+      "id": "exa-free-tier",
+      "name": "Exa 免费搜索 API 额度",
+      "price": "免费（每月 $10 额度）",
+      "requirements": "注册账号即可，无需绑卡；每月额度月初重置不累计；初创计划需另行申请审核",
+      "risk": "low",
+      "tags": [
+        "免费档"
+      ],
+      "url": "https://exa.ai/pricing",
+      "verifiedAt": "2026-11-24",
+      "visible": true
+    },
+    {
+      "category": "云服务器",
+      "description": "Always Free 长期免费档：每团队 4GB 内存、1.25 核 CPU、40GB 磁盘、2 个服务器位，可跑沙箱、机器人、网站与游戏服，不休眠、不过期。",
+      "expiresAt": "",
+      "id": "altare-always-free",
+      "name": "Altare 免费云服务器",
+      "price": "免费",
+      "requirements": "邮箱注册即可，无需绑卡；免费档名额有限，高峰期创建服务器可能需排队重试；部分地区与功能需付费 Plus",
+      "risk": "medium",
+      "tags": [
+        "免费档"
+      ],
+      "url": "https://altare.gg/en/help/billing/free-package-limits",
+      "verifiedAt": "2026-11-24",
+      "visible": true
+    },
+    {
+      "category": "API 额度",
+      "description": "百炼新用户开通即享专属免费额度，覆盖百余款大模型（文本、图像、音视频等多模态），新人享千万 Token 免费试用。",
+      "expiresAt": "",
+      "id": "aliyun-bailian-free-tokens",
+      "name": "阿里云百炼新人免费 Token",
+      "price": "免费（新人千万 Token 试用）",
+      "requirements": "开通百炼服务即享；具体额度、适用模型与有效期以控制台显示为准",
+      "risk": "low",
+      "tags": [
+        "国内",
+        "大厂"
+      ],
+      "url": "https://www.aliyun.com/product/bailian",
+      "verifiedAt": "2026-11-24",
+      "visible": true
+    },
+    {
+      "id": "teleagent-free-cloud-pc",
+      "name": "中国电信 TeleAgent 免费云电脑",
+      "description": "注册即领一台 Windows 云电脑，限时免费体验；新注册送 3000 积分",
+      "category": "云服务器",
+      "price": "免费",
+      "requirements": "手机号验证码注册，免绑卡；限时免费体验期，截止日期官方未公布",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-24",
+      "risk": "low",
+      "url": "https://agent.teleai.com.cn",
+      "visible": true,
+      "tags": [
+        "云电脑",
+        "免费",
+        "中国电信"
+      ]
+    },
+    {
+      "id": "amd-cloud-credits",
+      "name": "AMD 免费云 GPU 额度",
+      "description": "加入 AMD AI Developer Program 可申请免费云 GPU 额度：AMD Developer Cloud 裸机 GPU，或 Fireworks AI 托管推理 $50 额度。",
+      "url": "https://www.amd.com/en/developer/resources/technical-articles/2026/how-to-claim-amd-cloud-credits.html",
+      "category": "免费额度",
+      "tags": [
+        "大厂",
+        "免费档"
+      ],
+      "visible": true,
+      "price": "免费（$50 推理额度 / 90 天）",
+      "requirements": "加入 AMD AI Developer Program 后在 Member Perks 申请，审批 2–3 个工作日；Developer Cloud 额度激活后 30 天有效",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-25",
+      "risk": "low"
+    },
+    {
+      "id": "aws-startup-credits",
+      "name": "AWS 云创计划初创企业抵扣券",
+      "description": "亚马逊云科技云创计划：符合条件的中国初创企业可领云服务抵扣券，另有技术支持与培训。",
+      "url": "https://aws.amazon.com/cn/campaigns/metaverse/startup-support-programe-cloud-service-discount-coupons-contact-us",
+      "category": "免费额度",
+      "tags": [
+        "大厂",
+        "初创"
+      ],
+      "visible": true,
+      "price": "¥3,500 起，最高 ¥175,000",
+      "requirements": "中国注册成立的未上市初创企业，且为 AWS 新客户；最高档需已获风投或入驻合作孵化器/联合办公空间",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-25",
+      "risk": "medium"
+    },
+    {
+      "id": "tencent-tokenhub-1m",
+      "name": "腾讯云 TokenHub 新用户 100 万 Token",
+      "description": "TokenHub 模型广场新主账号可领 100 万免费 Token，覆盖 DeepSeek、GLM、Kimi、MiniMax 等主流模型。",
+      "url": "https://www.tencentcloud.com/techpedia/144120",
+      "category": "API 额度",
+      "tags": [
+        "腾讯云",
+        "国内"
+      ],
+      "visible": true,
+      "price": "每模型 100 万 Token",
+      "requirements": "腾讯云新主账号、首次开通 TokenHub；每模型限领 1 次，额度有效期 90 天",
+      "expiresAt": "2026-12-31",
+      "verifiedAt": "2026-11-25",
+      "risk": "low"
+    },
+    {
+      "id": "exa-startups",
+      "name": "Exa 初创企业计划最高 $15,000 额度",
+      "description": "面向 AI 初创的 Exa 搜索 API 额度：获批即得 $2,500，充值 1:1 匹配最高 $5,000，合作项目最高 $15,000。",
+      "url": "https://exa.ai/startups",
+      "category": "API 额度",
+      "tags": [
+        "初创",
+        "新客"
+      ],
+      "visible": true,
+      "price": "最高 $15,000（标准 $7,500）",
+      "requirements": "pre-seed 至 A 轮、做 AI 产品的初创，且为 Exa 付费新用户；起始额度 6 个月过期，匹配额度 12 个月内解锁",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-25",
+      "risk": "medium"
+    },
+    {
+      "id": "openai-pro-api-credits",
+      "name": "ChatGPT Pro 每月返等额 API 额度",
+      "description": "ChatGPT Pro / Business 订阅每月返与其订阅价等额的 API 额度，最高每月 $500，需在账单设置中领取。",
+      "url": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+      "category": "API 额度",
+      "tags": [
+        "大厂",
+        "订阅权益"
+      ],
+      "visible": true,
+      "price": "每月 $100–$500 API 额度",
+      "requirements": "需 ChatGPT Pro（$100/月起）或 Business 付费订阅满 7 天；ChatGPT 与 API 组织须为同一邮箱；额度当月过期不结转",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-25",
+      "risk": "medium"
+    },
+    {
+      "id": "aliyun-student-300",
+      "name": "阿里云学生优惠 300 元代金券",
+      "description": "云工开物·高校用云计划：在校大学生认证后领 300 元无门槛代金券，叠加活动价轻量服务器可 0 元/年。",
+      "url": "https://developer.aliyun.com/article/1772554",
+      "category": "云服务器",
+      "tags": [
+        "阿里云",
+        "学生"
+      ],
+      "visible": true,
+      "price": "300 元代金券，轻量 38 元/年起",
+      "requirements": "中国大陆及港澳台全日制在校生，完成学生认证（支付宝/学信网）；代金券每日限量先到先得；双十一叠加价截至 11 月 30 日",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-25",
+      "risk": "low"
+    },
+    {
+      "id": "aliyun-opc-1m",
+      "name": "阿里云 OPC 创新助力计划",
+      "description": "面向一人公司/AI 创业者的扶持：AI 产品先用后返，最高 100 万元等额 Token 补贴，另有满额返券与专家领航。",
+      "url": "https://opc.aliyun.com/products",
+      "category": "API 额度",
+      "tags": [
+        "阿里云",
+        "初创"
+      ],
+      "visible": true,
+      "price": "最高 100 万元 Token 补贴",
+      "requirements": "提交申请并通过审核；按月度用量达标次月发券，单客户累计上限 100 万元；另有满 10 元起的五档满额返券",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-25",
+      "risk": "medium"
+    },
+    {
+      "id": "infomaniak-ai-1m",
+      "name": "Infomaniak AI 服务 100 万免费额度",
+      "description": "瑞士云厂商 Infomaniak 的 AI 服务：新用户 100 万免费额度试用 1 个月，可调开源 LLM、语音转录与图像生成模型。",
+      "url": "https://www.infomaniak.com/en/support/faq/2845/getting-started-guide-ai-services-sovereign-ai-services",
+      "category": "API 额度",
+      "tags": [
+        "欧洲",
+        "需绑卡"
+      ],
+      "visible": true,
+      "price": "100 万免费额度 / 1 个月",
+      "requirements": "需绑定信用卡；额度有效期 1 个月，之后按量付费；数据在瑞士境内处理",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-25",
+      "risk": "medium"
+    },
+    {
+      "id": "x-api-70-credit",
+      "name": "X API 新账户最高 $70 激励额度",
+      "description": "X API 按量付费新账户：首次购额度得 $20，首笔自动充值最高再匹配 $50，合计最高 $70。",
+      "url": "https://docs.x.com/x-api/getting-started/free-credits",
+      "category": "API 额度",
+      "tags": [
+        "需绑卡",
+        "新客"
+      ],
+      "visible": true,
+      "price": "最高 $70（$20+$50）",
+      "requirements": "绑定首张信用卡/借记卡并完成首次购额度；首笔自动充值按 1:1 匹配最高 $50；额度自授予起 3 个月过期",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-25",
+      "risk": "medium"
+    },
+    {
+      "id": "novita-startups",
+      "name": "Novita AI 初创计划最高 $10,000 额度",
+      "description": "面向获投 AI 原生初创的 Novita 模型 API 与 Agent 沙箱额度：$1,000 到账，其余按消费匹配。",
+      "url": "https://startups.novita.ai/",
+      "category": "API 额度",
+      "tags": [
+        "初创",
+        "新客"
+      ],
+      "visible": true,
+      "price": "最高 $10,000（$1,000 到账）",
+      "requirements": "获风投、B 轮及以前的 AI 原生初创，且为 Novita 新用户；其余 $9,000 按消费匹配，1 年内兑现",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-25",
+      "risk": "medium"
+    },
+    {
+      "id": "baidu-ocr-unlimited-200",
+      "name": "百度智能云文档解析免费 200 页",
+      "description": "百度智能云文字识别「文档解析（Unlimited-OCR）」接口限时免费：实名认证后自动发放免费测试资源，支持长文档结构化解析。",
+      "url": "https://cloud.baidu.com/doc/OCR/s/skibizxzo",
+      "category": "API 额度",
+      "tags": [
+        "百度",
+        "国内"
+      ],
+      "visible": true,
+      "price": "免费 200 页（个人实名）",
+      "requirements": "百度智能云账号完成实名认证，进入文字识别控制台约 10 分钟自动发放；个人 200 页、企业 1000 页；接口限时免费，结束时间未公布",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-25",
+      "risk": "low"
+    },
+    {
+      "id": "zcode-nightly-300m",
+      "name": "ZCode 每晚免费领 3 亿 Token",
+      "description": "智谱 ZCode 每晚 19:00 在客户端内领取 3 亿 GLM-5.3-Flash 免费 Token（周末 5 亿），当晚 23:00 至次日 09:00 可用",
+      "url": "https://zcode.z.ai/cn",
+      "category": "模型试用",
+      "tags": [
+        "智谱",
+        "免费"
+      ],
+      "visible": true,
+      "price": "免费（每日 3 亿 Token）",
+      "requirements": "需将 ZCode 更新至最新版并在客户端内领取；仅限 GLM-5.3-Flash、晚间时段及 ZCode 客户端内使用，不可导出为 API Key；免费账号也可领取",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-28",
+      "risk": "low"
+    },
+    {
+      "id": "baidu-qianfan-newuser",
+      "name": "百度千帆新用户免费 1700 万 Token",
+      "description": "首次开通千帆大模型平台自动发放：17 个指定模型各 100 万 Tokens，含 ERNIE、DeepSeek、Kimi、Qwen3 等",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+      "category": "API 额度",
+      "tags": [
+        "百度",
+        "国内",
+        "新客"
+      ],
+      "visible": true,
+      "price": "免费（17 个模型各 100 万 Token）",
+      "requirements": "千帆新用户首次开通自动发放；每份额度有效期 3 个月；仅抵扣在线推理，不抵扣批量推理",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-28",
+      "risk": "low"
+    },
+    {
+      "id": "super-protocol-startups",
+      "name": "Super Protocol 初创计划 $5,000 算力额度",
+      "description": "面向早期 AI 初创的机密计算额度，可用于 GPU 小时、模型路由 Token 与应用市场，12 个月有效、不占股",
+      "url": "https://www.superprotocol.com/developers/startups",
+      "category": "免费额度",
+      "tags": [
+        "初创"
+      ],
+      "visible": true,
+      "price": "$5,000 额度 / 12 个月",
+      "requirements": "pre-seed 至 A 轮、处理敏感数据（医疗/金融/法律/个人数据等）的 AI 初创；需提交申请并通过审核",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-28",
+      "risk": "medium"
+    },
+    {
+      "id": "ai21-free-trial",
+      "name": "AI21 Labs 免费试用 $10 API 额度",
+      "description": "AI21 Jamba 系列模型 API 免费试用额度，注册即得，7 天内有效",
+      "url": "https://www.ai21.com/pricing",
+      "category": "API 额度",
+      "tags": [
+        "新客"
+      ],
+      "visible": true,
+      "price": "$10 额度 / 7 天",
+      "requirements": "注册 AI21 账号即可领取；官方称免费试用无需绑卡",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-28",
+      "risk": "low"
+    },
+    {
+      "id": "cloudways-bfcm-2026",
+      "name": "Cloudways 黑五新客前两月 80% off",
+      "description": "托管云主机黑五活动：新客首两月账单 80% off（每月最高减 $200），含免费无限次网站迁移，优惠码 BFCM802",
+      "url": "https://www.cloudways.com/blog/thanksgiving-black-friday-cyber-monday-deal/",
+      "category": "云服务器",
+      "tags": [
+        "黑五",
+        "新客"
+      ],
+      "visible": true,
+      "price": "前两月 80% off（$2.2/月起）",
+      "requirements": "仅限新客，注册时填写优惠码 BFCM802；两月后恢复原价",
+      "expiresAt": "2026-12-04",
+      "verifiedAt": "2026-11-28",
+      "risk": "medium"
+    },
+    {
+      "id": "tencent-cloud-free-trial",
+      "name": "腾讯云免费试用：60+ 款产品 0 元体验",
+      "description": "腾讯云免费体验馆：轻量应用服务器 2核2G 免费 1 个月、CVM 蜂驰型免费 7 天等 60+ 款云产品 0 元试用",
+      "url": "https://cloud.tencent.com/act/pro/free",
+      "category": "云服务器",
+      "tags": [
+        "腾讯云",
+        "国内",
+        "试用"
+      ],
+      "visible": true,
+      "price": "免费试用（轻量 1 个月）",
+      "requirements": "限对应产品的新用户；需完成实名认证；部分商品每日限量，先到先得",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-28",
+      "risk": "low"
+    },
+    {
+      "id": "gcp-300-trial",
+      "name": "Google Cloud 新用户 $300 试用额度",
+      "description": "新用户注册得 $300 免费额度，可用于 GCP 全线产品试用，升级为付费账户前不会收费",
+      "url": "https://cloud.google.com/free",
+      "category": "云服务器",
+      "tags": [
+        "大厂",
+        "新客"
+      ],
+      "visible": true,
+      "price": "$300 额度 / 90 天",
+      "requirements": "新用户；需绑卡验证身份，试用期不收费",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-28",
+      "risk": "medium"
+    },
+    {
+      "id": "akamai-linode-100",
+      "name": "Akamai Cloud（Linode）新客 $100 额度",
+      "description": "新客注册得 $100 额度，可用于云服务器、对象存储、负载均衡等（不含 GPU），60 天内有效",
+      "url": "https://www.linode.com/lp/free-credit-100-5000/",
+      "category": "云服务器",
+      "tags": [
+        "大厂",
+        "新客"
+      ],
+      "visible": true,
+      "price": "$100 额度 / 60 天",
+      "requirements": "仅限新客；需绑定有效支付方式验证身份，试用期不收费",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-28",
+      "risk": "medium"
+    },
+    {
+      "id": "kimi-for-science",
+      "name": "Kimi for Science 科研最高 $20,000 API 额度",
+      "description": "Moonshot AI「Kimi for Science」计划：面向自然科学、工程及交叉学科的研究者与团队，入选项目最高可获 $20,000 Kimi API 额度（约 70 亿 Token，Kimi K3.1 Pro），另有技术支持与新模型优先体验。",
+      "url": "https://www.kimi.ai/news/kimi-for-science-program",
+      "category": "API 额度",
+      "tags": [
+        "Moonshot AI",
+        "科研"
+      ],
+      "visible": true,
+      "price": "最高 $20,000 额度",
+      "requirements": "需为自然科学、工程及交叉学科研究者或团队，提交研究背景与使用计划申请并通过审核；首批申请截止 2026-12-08，后续批次将开放",
+      "expiresAt": "2026-12-08",
+      "verifiedAt": "2026-11-29",
+      "risk": "medium"
+    },
+    {
+      "id": "byteplus-modelark-freetrial",
+      "name": "BytePlus ModelArk 新用户免费 Token",
+      "description": "BytePlus ModelArk 新用户免费试用：每款大语言模型 50 万免费 Token（总计超 1000 万），Seedream 各款 200 张免费图片，Seedance 200 万视频 Token；开启「Free Tokens Only」模式可避免超额扣费。",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/free-tokens-only-mode",
+      "category": "API 额度",
+      "tags": [
+        "BytePlus",
+        "字节跳动"
+      ],
+      "visible": true,
+      "price": "每模型 50 万 Token 免费",
+      "requirements": "新注册 BytePlus 账号并提交企业信息，一次性免费额度；需在控制台开启 Free Tokens Only 模式；部分模型（如 Seedance 2.x）开通需先预存",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-29",
+      "risk": "medium"
+    },
+    {
+      "id": "cloudferro-launch",
+      "name": "CloudFerro 初创计划最高 €10,000 评估额度",
+      "description": "欧洲云厂商 CloudFerro Launch 计划：初创企业可申请免费评估额度，Spark 最高 €2,000、Orbit 最高 €5,000、Mission 最高 €10,000，12 个月内总额最高 €100,000，可直接用地球观测数据与 GPU 算力。",
+      "url": "https://www.cloudferro.com/pricing/free-trial/",
+      "category": "云服务器",
+      "tags": [
+        "CloudFerro",
+        "欧洲"
+      ],
+      "visible": true,
+      "price": "最高 €10,000 评估额度",
+      "requirements": "需为已注册的独立初创企业，有技术团队、在研产品或原型及明确的云工作负载，提交申请并通过审核；侧重欧洲（尤其波兰及中东欧），其他地区个案审批",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-29",
+      "risk": "medium"
+    },
+    {
+      "id": "alibaba-ai-catalyst-120k",
+      "name": "阿里云 AI Catalyst 初创计划最高 $120,000 额度",
+      "description": "阿里云 AI Catalyst 计划：以 AI 为核心技术的初创企业最高可获 $120,000 云额度，另有最高 20 亿 Model Studio 免费 Token 与 AI 专家一对一咨询。",
+      "url": "https://www.alibabacloud.com/en/startup/ai",
+      "category": "云服务器",
+      "tags": [
+        "阿里云",
+        "初创企业"
+      ],
+      "visible": true,
+      "price": "最高 $120,000 额度",
+      "requirements": "需为 10 年内成立的未上市公司，以 AI 为核心技术开发主要产品或方案，有可访问官网；提交申请并通过审核（约 4–5 个工作日）；额度有效期 12 个月",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-29",
+      "risk": "medium"
+    },
+    {
+      "id": "tencent-startup-100k",
+      "name": "腾讯云初创计划最高 $100,000 云额度",
+      "description": "腾讯云初创计划：为初创企业提供云服务代金券、产品折扣、技术培训与市场支持，公开材料中最高额度为 $100,000；官方活动页确认计划开放，具体额度以审核为准。",
+      "url": "https://www.tencentcloud.com/campaign/startupprogram",
+      "category": "云服务器",
+      "tags": [
+        "腾讯云",
+        "初创企业"
+      ],
+      "visible": true,
+      "price": "最高 $100,000 额度",
+      "requirements": "需为 5 年内初创企业（VC 或加速器背书优先），公司域名邮箱注册并提交申请审核；具体额度与权益以官方审核结果为准",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-29",
+      "risk": "medium"
+    },
+    {
+      "id": "aliyun-student-lightweight-38",
+      "name": "阿里云学生轻量应用服务器约 38 元/年",
+      "description": "阿里云学生认证后，轻量应用服务器 2核2G、峰值 200M 带宽、40GB ESSD 云盘约 38 元/年，适合建站、课程作业与个人项目练手。",
+      "url": "https://developer.aliyun.com/article/1772554",
+      "category": "云服务器",
+      "tags": [
+        "阿里云",
+        "学生",
+        "国内"
+      ],
+      "visible": true,
+      "price": "约 38 元/年",
+      "requirements": "需完成阿里云学生身份认证；部分配置为抢购价，实付以活动页为准；续费价不等于首年价",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-29",
+      "risk": "low"
+    },
+    {
+      "id": "aliyun-student-e-99",
+      "name": "阿里云学生 ECS 经济型 e 实例 99 元/年",
+      "description": "阿里云学生认证后，ECS 经济型 e 实例 2核2G、3M 固定带宽、40GB ESSD Entry 系统盘约 99 元/年，标准云服务器体系，适合长期维护个人网站与 API 服务。",
+      "url": "https://developer.aliyun.com/article/1772554",
+      "category": "云服务器",
+      "tags": [
+        "阿里云",
+        "学生",
+        "国内"
+      ],
+      "visible": true,
+      "price": "99 元/年",
+      "requirements": "需完成阿里云学生身份认证；实付以活动页为准；续费价不等于首年价",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-29",
+      "risk": "low"
+    },
+    {
+      "id": "aliyun-student-u1-199",
+      "name": "阿里云学生通用算力型 u1 实例 199 元/年",
+      "description": "阿里云学生认证后，ECS 通用算力型 u1 实例 2核4G、5M 固定带宽、80GB ESSD Entry 系统盘约 199 元/年，适合团队项目、竞赛部署与轻量 AI 应用。",
+      "url": "https://developer.aliyun.com/article/1772554",
+      "category": "云服务器",
+      "tags": [
+        "阿里云",
+        "学生",
+        "国内"
+      ],
+      "visible": true,
+      "price": "199 元/年",
+      "requirements": "需完成阿里云学生身份认证；实付以活动页为准；续费价不等于首年价",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-29",
+      "risk": "low"
+    },
+    {
+      "id": "aliyun-qoder-student-1m",
+      "name": "阿里云 Qoder CN 专业版学生免费 1 个月",
+      "description": "阿里云 Qoder CN 大学生专属福利：完成学生认证后可领专业版 1 个月免费抵扣，智能体自主编程工具，兼容 Qwen、GLM、Kimi、DeepSeek 等多模型。",
+      "url": "https://developer.aliyun.com/article/1772554",
+      "category": "免费额度",
+      "tags": [
+        "阿里云",
+        "学生",
+        "AI 编程"
+      ],
+      "visible": true,
+      "price": "免费 1 个月",
+      "requirements": "需完成阿里云学生身份认证并领取 300 元代金券，在 Qoder CN 下单页选个人专业版 1 个月规格由代金券抵扣；代金券仅可使用一次",
+      "expiresAt": "",
+      "verifiedAt": "2026-11-29",
+      "risk": "low"
+    },
+    {
+      "id": "cloudcone-bf-2026",
+      "name": "CloudCone 黑五 VPS $12.24/年起",
+      "description": "CloudCone 黑五大促：存储型 VPS $12.24/年起（1核1G/50GB/3TB），纯 SSD VPS $13.89/年起（1核1G/20GB/3TB），终身续费同价，含独立 IPv4。",
+      "url": "https://hello.cloudcone.com/bf-2026-ssd-vps-sale/",
+      "category": "云服务器",
+      "tags": [
+        "CloudCone",
+        "黑五"
+      ],
+      "visible": true,
+      "price": "$12.24/年起",
+      "requirements": "黑五活动 2026-11-25 至 2026-12-12；库存有限，促销款不可升级或更换；以结账页实付为准",
+      "expiresAt": "2026-12-12",
+      "verifiedAt": "2026-11-29",
+      "risk": "low"
+    },
+    {
+      "id": "nebius-builder-program",
+      "name": "Nebius Builder 计划免费 $125 额度",
+      "description": "Nebius AI Builder 计划免费加入：$25 AI Cloud GPU 额度（Spot 价可跑 B300 一下午或 H100 一天，无需绑卡）+$25 Token Factory 推理额度 + $25 Tavily + $50 Toloka。",
+      "url": "https://dev.nebius.com/builders",
+      "category": "免费额度",
+      "tags": [
+        "Nebius",
+        "GPU",
+        "初创计划"
+      ],
+      "visible": true,
+      "price": "$25 GPU 额度 + $25 推理额度等",
+      "requirements": "免费加入，需填申请表（含 GitHub 主页链接）并通过邮箱验证；额度自发放起 90 天内有效，仅限学习/测试，不可用于生产；Spot 容量可中断",
+      "expiresAt": "",
+      "verifiedAt": "2026-12-01",
+      "risk": "medium"
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "name": "Cloudflare Workers AI 每天 1 万算力点免费",
+      "description": "Cloudflare Workers AI 免费档：每天 10,000 Neurons 免费额度，可调用 Llama 3.3 70B、GPT-OSS 120B 等模型，每日 00:00 UTC 重置；超额需升级付费版。",
+      "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "category": "API 额度",
+      "tags": [
+        "Cloudflare",
+        "AI 推理"
+      ],
+      "visible": true,
+      "price": "免费，每天 1 万 Neurons",
+      "requirements": "免费版无需绑卡；超出免费额度后请求失败，不自动扣费",
+      "expiresAt": "",
+      "verifiedAt": "2026-12-01",
+      "risk": "low"
+    },
+    {
+      "id": "regolo-free-trial",
+      "name": "Regolo 免费试用每天 100 万 Token（30 天）",
+      "description": "意大利 Regolo（Seeweb 旗下）30 天免费试用：全部 Core 模型（DeepSeek、Qwen、GLM、GPT-OSS 等）每天 100 万 Token，无需绑卡；到期后转按量付费，不自动扣费。",
+      "url": "https://regolo.ai/pricing/",
+      "category": "API 额度",
+      "tags": [
+        "Regolo",
+        "免费试用"
+      ],
+      "visible": true,
+      "price": "免费，100 万 Token/天 × 30 天",
+      "requirements": "新用户一次性试用；无需信用卡；欧盟托管、零数据留存；大模型按倍率消耗额度",
+      "expiresAt": "",
+      "verifiedAt": "2026-12-01",
+      "risk": "medium"
+    },
+    {
+      "id": "instabox-free-sandbox",
+      "name": "InstaBox 免费沙箱 4核8G",
+      "description": "InstaBox 免费档：1 台 4核8G Firecracker 沙箱（20GB 磁盘、5 个快照、每月 100GB 出站流量），空闲 30 分钟自动暂停，单次运行最长 8 小时。",
+      "url": "https://instabox.sh/pricing",
+      "category": "云服务器",
+      "tags": [
+        "InstaBox",
+        "沙箱"
+      ],
+      "visible": true,
+      "price": "免费，1 台 4核8G",
+      "requirements": "免费档永不计费；部分资料称免费工作区需先绑卡才能运行（官方定价页未注明）；仅 agent-browser 等模板可用",
+      "expiresAt": "",
+      "verifiedAt": "2026-12-01",
+      "risk": "medium"
+    },
+    {
+      "id": "ocean-network-subsidy",
+      "name": "Ocean Network GPU 推理补贴：首笔 $7.30 免费",
+      "description": "Ocean Network 去中心化 GPU 云补贴：首笔 $7.30 免费（约 2 小时 H200），之后每周 5 折（上限 $10）；H200 约 $2.16/小时，按小时预订，OpenAI 兼容接口。",
+      "url": "https://oncompute.ai/",
+      "category": "免费额度",
+      "tags": [
+        "Ocean",
+        "GPU"
+      ],
+      "visible": true,
+      "price": "首笔 $7.30 免费 + 每周 5 折",
+      "requirements": "需 Base 链钱包（可邮箱/社交登录内置钱包）；补贴仅适用于标注 Subsidized 的节点；平台仍处 Beta",
+      "expiresAt": "",
+      "verifiedAt": "2026-12-01",
+      "risk": "medium"
+    },
+    {
+      "id": "tencent-cvm-first-order-free",
+      "name": "腾讯云 CVM 首单免费 1 个月",
+      "description": "腾讯云 CVM 产品首单免费 1 个月：个人 2核2G 3M、企业 2核4G 3M、会员标准型 S8 4核8G 1M，0 元；与轻量免费试用不同，是 CVM 首单专享。",
+      "url": "https://cloud.tencent.com/developer/article/2790541",
+      "category": "云服务器",
+      "tags": [
+        "腾讯云",
+        "CVM"
+      ],
+      "visible": true,
+      "price": "免费 1 个月",
+      "requirements": "产品首单用户（从未购买过 CVM）；每日限量，先到先得；需实名认证",
+      "expiresAt": "",
+      "verifiedAt": "2026-12-01",
+      "risk": "low"
+    }
+  ],
+  "links": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "description": "OpenAI 对话 AI",
+      "url": "https://chatgpt.com/",
+      "category": "AI 对话",
+      "tags": [
+        "OpenAI"
+      ],
+      "visible": true,
+      "pricing": "freemium",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "description": "Google 多模态 AI",
+      "url": "https://gemini.google.com/",
+      "category": "AI 对话",
+      "tags": [
+        "Google"
+      ],
+      "visible": true,
+      "pricing": "freemium",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "description": "Anthropic 对话 AI",
+      "url": "https://claude.ai/",
+      "category": "AI 对话",
+      "tags": [
+        "Anthropic"
+      ],
+      "visible": true,
+      "pricing": "freemium",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "muse",
+      "name": "Muse",
+      "description": "Meta 个人 AI 助理",
+      "url": "https://muse.ai/",
+      "category": "AI 助理",
+      "tags": [
+        "Meta"
+      ],
+      "visible": true,
+      "pricing": "freemium",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "gpt-image-playground",
+      "name": "GPT Image Playground",
+      "description": "GPT 生图试玩台",
+      "url": "https://gpt-image-playground.cooksleep.dev/",
+      "category": "AI 绘图",
+      "tags": [
+        "生图",
+        "OpenAI"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "google-flow",
+      "name": "Google Flow",
+      "description": "Google AI 影视创作",
+      "url": "https://labs.google/fx/tools/flow",
+      "category": "AI 视频",
+      "tags": [
+        "Google",
+        "Veo"
+      ],
+      "visible": true,
+      "pricing": "freemium",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "supergpt",
+      "name": "SuperGPT",
+      "description": "多模型聚合控制台",
+      "url": "https://console.supergpt.dev/",
+      "category": "AI 工具",
+      "tags": [
+        "聚合"
+      ],
+      "visible": true,
+      "pricing": "freemium",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "description": "国产开源大模型",
+      "url": "https://chat.deepseek.com/",
+      "category": "AI 对话",
+      "tags": [
+        "国产",
+        "开源"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "doubao",
+      "name": "豆包",
+      "description": "字节 AI 助手",
+      "url": "https://www.doubao.com/",
+      "category": "AI 对话",
+      "tags": [
+        "字节",
+        "国产"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "zhipu",
+      "name": "智谱清言",
+      "description": "GLM 模型对话入口",
+      "url": "https://chatglm.cn/",
+      "category": "AI 对话",
+      "tags": [
+        "国产",
+        "GLM"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "jimeng",
+      "name": "即梦 AI",
+      "description": "剪映 AI 图/视频创作",
+      "url": "https://jimeng.jianying.com/",
+      "category": "AI 绘图",
+      "tags": [
+        "字节",
+        "视频"
+      ],
+      "visible": true,
+      "pricing": "freemium",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "mimo",
+      "name": "小米 MiMo",
+      "description": "小米大模型工作室",
+      "url": "https://aistudio.xiaomimimo.com/",
+      "category": "AI 对话",
+      "tags": [
+        "小米",
+        "国产"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "picwish",
+      "name": "佐糖 AI",
+      "description": "抠图去水印修图",
+      "url": "https://picwish.cn/",
+      "category": "AI 工具",
+      "tags": [
+        "图片处理"
+      ],
+      "visible": true,
+      "pricing": "freemium",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "huaban",
+      "name": "花瓣网",
+      "description": "设计师灵感图库",
+      "url": "https://huaban.com/",
+      "category": "设计素材",
+      "tags": [
+        "灵感",
+        "图库"
+      ],
+      "visible": true,
+      "pricing": "freemium",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "railway-12306",
+      "name": "12306",
+      "description": "铁路官方购票",
+      "url": "https://www.12306.cn/",
+      "category": "生活服务",
+      "tags": [
+        "火车票",
+        "出行"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "maoken",
+      "name": "猫啃网",
+      "description": "免费可商用字体",
+      "url": "https://www.maoken.com/",
+      "category": "设计素材",
+      "tags": [
+        "字体",
+        "可商用"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "fonts-tianxia",
+      "name": "字体天下",
+      "description": "字体下载与预览",
+      "url": "https://www.fonts.net.cn/",
+      "category": "设计素材",
+      "tags": [
+        "字体"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "iconfont",
+      "name": "阿里巴巴矢量图标库",
+      "description": "iconfont 图标库",
+      "url": "https://www.iconfont.cn/",
+      "category": "设计素材",
+      "tags": [
+        "图标",
+        "阿里"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "react-bits",
+      "name": "React Bits",
+      "description": "React 动效组件库",
+      "url": "https://reactbits.dev/",
+      "category": "开发",
+      "tags": [
+        "React",
+        "动效"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "banwen",
+      "name": "办文绿软",
+      "description": "绿软与 Adobe 插件",
+      "url": "https://www.5071211.com/",
+      "category": "软件资源",
+      "tags": [
+        "绿软",
+        "Adobe"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "aboutppt",
+      "name": "PPT工具网",
+      "description": "PPT 模板工具导航",
+      "url": "https://www.aboutppt.com/",
+      "category": "办公",
+      "tags": [
+        "PPT",
+        "模板"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "cstimer",
+      "name": "CStimer",
+      "description": "魔方在线计时",
+      "url": "https://cstimer.net/",
+      "category": "小工具",
+      "tags": [
+        "魔方",
+        "计时"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "gmail",
+      "name": "Gmail",
+      "description": "Google 邮箱",
+      "url": "https://mail.google.com/",
+      "category": "邮箱",
+      "tags": [
+        "Google",
+        "邮箱"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "qq-mail",
+      "name": "QQ邮箱",
+      "description": "腾讯邮箱",
+      "url": "https://mail.qq.com/",
+      "category": "邮箱",
+      "tags": [
+        "腾讯",
+        "邮箱"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "cnki",
+      "name": "中国知网",
+      "description": "学术论文数据库",
+      "url": "https://www.cnki.net/",
+      "category": "学术",
+      "tags": [
+        "论文",
+        "数据库"
+      ],
+      "visible": true,
+      "pricing": "freemium",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "freeimg",
+      "name": "FREE IMAGE",
+      "description": "本站免费生图站",
+      "url": "https://freeimg.top/",
+      "category": "AI 绘图",
+      "tags": [
+        "本站",
+        "生图"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "description": "开源代码托管",
+      "url": "https://github.com/",
+      "category": "开发",
+      "tags": [
+        "开源",
+        "代码"
+      ],
+      "visible": true,
+      "pricing": "freemium",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "nwafu-ehall",
+      "name": "西农一站式",
+      "description": "西农网上办事大厅",
+      "url": "https://ehall.nwafu.edu.cn/",
+      "category": "校园",
+      "tags": [
+        "西农",
+        "办事"
+      ],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": "2026-11-23"
+    },
+    {
+      "id": "entry-mwtcolze-7xtmv5",
+      "name": "IP评测",
+      "description": "测试ip纯净度",
+      "url": "https://ip.net.coffee/",
+      "category": "",
+      "tags": [],
+      "visible": true,
+      "pricing": "free",
+      "linkStatus": "ok",
+      "verifiedAt": ""
+    }
+  ],
+  "oss": [
+    {
+      "id": "daozai",
+      "name": "岛仔 Daozai",
+      "description": "Rust 写的 Windows 桌面信息岛：歌词、验证码、日程、AI 额度悬浮一屏看全",
+      "url": "https://github.com/Renly1994/xiaotang-daozai",
+      "category": "精选项目",
+      "tags": [
+        "Windows",
+        "桌面"
+      ],
+      "visible": true,
+      "stars": 2155,
+      "version": "v0.6.72",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "quicklook",
+      "name": "QuickLook",
+      "description": "把 macOS 空格预览搬到 Windows：选中文件按空格，图片、文档、压缩包直接预览",
+      "url": "https://github.com/QL-Win/QuickLook",
+      "category": "精选项目",
+      "tags": [
+        "Windows",
+        "效率"
+      ],
+      "visible": true,
+      "stars": 25957,
+      "version": "4.5.0",
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "gopeed",
+      "name": "Gopeed",
+      "description": "全平台高速下载器：HTTP、磁力、种子全支持，界面现代、扩展丰富",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "category": "精选项目",
+      "tags": [
+        "下载",
+        "跨平台"
+      ],
+      "visible": true,
+      "stars": 28178,
+      "version": "v2.0.0",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "id": "lightcraft",
+      "name": "LightC",
+      "description": "C盘清理神器",
+      "url": "https://github.com/Chunyu33/light-c",
+      "category": "精选项目",
+      "tags": [
+        "存储管理"
+      ],
+      "visible": true,
+      "stars": 4317,
+      "version": "v2.19.1",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "deepseek-harness",
+      "name": "DeepSeek Harness",
+      "description": "DeepSeek 官方 Agent 框架：万物皆插件的 Harness 运行时",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "category": "精选项目",
+      "tags": [
+        "Agent",
+        "DeepSeek"
+      ],
+      "visible": true,
+      "stars": 288803,
+      "version": null,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "openclaw",
+      "name": "OpenClaw",
+      "description": "能真正动手干活的个人 AI 助理：跨平台运行，接聊天软件、跑自动化",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "精选项目",
+      "tags": [
+        "Agent",
+        "自动化"
+      ],
+      "visible": true,
+      "stars": 395446,
+      "version": "v2026.11.12",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "id": "dsh-go",
+      "name": "dsh-Go",
+      "description": "把 DeepSeek Harness 装进口袋：手机本机跑 Agent，也能遥控你的电脑",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "category": "精选项目",
+      "tags": [
+        "DeepSeek",
+        "移动端"
+      ],
+      "visible": true,
+      "stars": 34611,
+      "version": "v1.5.0",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "description": "最强的节点式 AI 绘图工作台：工作流可视化编排，SD、FLUX、Z-Image 都能跑",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "category": "精选项目",
+      "tags": [
+        "图像生成",
+        "工作流"
+      ],
+      "visible": true,
+      "stars": 149247,
+      "version": "v0.46.0",
+      "updatedAt": "2026-11-30"
+    },
+    {
+      "id": "flclash",
+      "name": "FlClash",
+      "description": "基于 ClashMeta 的多平台代理客户端，界面清爽，Windows/Android 都能用",
+      "url": "https://github.com/chen08209/FlClash",
+      "category": "精选项目",
+      "tags": [
+        "代理",
+        "跨平台"
+      ],
+      "visible": true,
+      "stars": 66390,
+      "version": "v0.9.5",
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "description": "本地跑大模型的最简方案：一行命令拉起 Llama、Qwen 等模型，自带 API 服务",
+      "url": "https://github.com/ollama/ollama",
+      "category": "精选项目",
+      "tags": [
+        "LLM",
+        "本地部署"
+      ],
+      "visible": true,
+      "stars": 188537,
+      "version": "v0.40.19",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "victory-nvidia",
+      "name": "VIctory-NVIDIA",
+      "description": "Xbox 兼容层 NVIDIA 特调版：RTX 上跑 Series X 游戏",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "category": "本周新星",
+      "tags": [
+        "游戏",
+        "Xbox"
+      ],
+      "visible": true,
+      "stars": 9490,
+      "version": "v2026.11.29.05",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "llm-asm",
+      "name": "llm.asm",
+      "description": "纯汇编跑大模型：12KB 推理 Qwen3，可启动的裸机系统",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "category": "本周新星",
+      "tags": [
+        "AI",
+        "汇编"
+      ],
+      "visible": true,
+      "stars": 3728,
+      "version": null,
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "opengame",
+      "name": "opengame",
+      "description": "超级游戏 Agent：把 20+ 编程 Agent 变成 AI 游戏工作室",
+      "url": "https://github.com/nexu-io/opengame",
+      "category": "本周新星",
+      "tags": [
+        "游戏",
+        "Agent"
+      ],
+      "visible": true,
+      "stars": 3600,
+      "version": null,
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "victory-fork",
+      "name": "victory-fork",
+      "description": "Xbox Series 游戏在 Windows PC 上运行的移植实验",
+      "url": "https://github.com/fxceless/victory-fork",
+      "category": "本周新星",
+      "tags": [
+        "游戏",
+        "模拟器"
+      ],
+      "visible": true,
+      "stars": 3399,
+      "version": null,
+      "updatedAt": "2026-11-28"
+    },
+    {
+      "id": "reloc",
+      "name": "Reloc",
+      "description": "iOS 配件级定位模拟器：iAP2/MFi 协议的虚拟位置工具",
+      "url": "https://github.com/Reukix/Reloc",
+      "category": "本周新星",
+      "tags": [
+        "iOS",
+        "工具"
+      ],
+      "visible": true,
+      "stars": 3378,
+      "version": "v1.0.7",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "last30days-skill",
+      "name": "Last30Days Skill",
+      "description": "给 Agent 的调研技能：一键深挖 Reddit、X、YouTube 近 30 天的真实讨论，本周涨星 +4,898",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "本周飙升",
+      "tags": [
+        "Agent",
+        "技能"
+      ],
+      "visible": true,
+      "stars": 77512,
+      "version": "v4.8.1",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "stitch-skills",
+      "name": "Stitch Skills",
+      "description": "Google 的 Agent 技能库：配合 Stitch MCP 服务器使用，本周涨星 +2,387",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "category": "本周飙升",
+      "tags": [
+        "Agent",
+        "技能"
+      ],
+      "visible": true,
+      "stars": 14323,
+      "version": "v1.0",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "nod",
+      "name": "nod",
+      "description": "n8n 出品的开源个人 Agent：自带电脑，追发票、退订样样行，本周涨星 +2,065",
+      "url": "https://github.com/n8n-io/nod",
+      "category": "本周飙升",
+      "tags": [
+        "Agent",
+        "n8n"
+      ],
+      "visible": true,
+      "stars": 5264,
+      "version": "nod-v0.10.3",
+      "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "open-code-review",
+      "name": "Open Code Review",
+      "description": "阿里开源的代码审查工具：安全、快速，经过内部大规模实战，本周涨星 +1,958",
+      "url": "https://github.com/alibaba/open-code-review",
+      "category": "本周飙升",
+      "tags": [
+        "代码审查",
+        "阿里"
+      ],
+      "visible": true,
+      "stars": 57251,
+      "version": "v1.14.4",
+      "updatedAt": "2026-11-26"
+    },
+    {
+      "id": "astryx",
+      "name": "Astryx",
+      "description": "Meta 开源的设计系统：完全可定制的组件体系，本周涨星 +1,803",
+      "url": "https://github.com/meta/astryx",
+      "category": "本周飙升",
+      "tags": [
+        "设计系统",
+        "Meta"
+      ],
+      "visible": true,
+      "stars": 33881,
+      "version": "v0.7.17",
+      "updatedAt": "2026-11-30"
+    }
+  ]
+}
